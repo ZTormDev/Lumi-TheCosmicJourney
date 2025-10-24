@@ -1,0 +1,34 @@
+[gd_scene load_steps=6 format=3 uid="uid://eebgyc27vr66"]
+
+[ext_resource type="Script" uid="uid://ogisgthw5w05" path="res://Scripts/UniverseBackground.gd" id="1_8ffim"]
+[ext_resource type="Script" uid="uid://bpbp7cdp7qfss" path="res://Scripts/CameraController.gd" id="1_evi0p"]
+[ext_resource type="Material" uid="uid://cpasilcis6msq" path="res://Shaders/SpaceBackground.tres" id="1_vk57k"]
+[ext_resource type="PackedScene" uid="uid://dj2cnxv2uuvad" path="res://Scenes/lumi.tscn" id="4_6444e"]
+[ext_resource type="Texture2D" uid="uid://b15fudl3nxnqq" path="res://Assets/testplanet.png" id="5_6444e"]
+
+[node name="Level1" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+script = ExtResource("1_evi0p")
+
+[node name="UniverseBackground" type="Node2D" parent="."]
+script = ExtResource("1_8ffim")
+
+[node name="ColorRect" type="ColorRect" parent="UniverseBackground"]
+material = ExtResource("1_vk57k")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Lumi" parent="." instance=ExtResource("4_6444e")]
+
+[node name="Planet" type="Sprite2D" parent="."]
+position = Vector2(7164, 35.000004)
+scale = Vector2(9.024039, 9.024039)
+texture = ExtResource("5_6444e")

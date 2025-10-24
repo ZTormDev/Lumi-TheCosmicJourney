@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cpasilcis6msq"]
+
+[ext_resource type="Shader" uid="uid://c226xyprnp5yy" path="res://Shaders/SpaceBackground.gdshader" id="1_4v6wt"]
+
+[resource]
+shader = ExtResource("1_4v6wt")
+shader_parameter/bg_color = Color(0.026999975, 0, 0.09, 1)
+shader_parameter/offset = Vector2(0, 0)
+shader_parameter/bigStarSlow = 8.0
+shader_parameter/mediumStarSlow = 12.0
+shader_parameter/smallStarSlow = 16.0
+shader_parameter/smallStarAmount = 0.002
+shader_parameter/mediumStarAmount = 0.01
+shader_parameter/bigStarAmount = 0.02
+shader_parameter/stars_opacity = 0.26
